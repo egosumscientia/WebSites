@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import MobileMenuDrawer from "./MobileMenuDrawer";
-import DropdownMenu from "./ui/DropdownMenu";
+import DropdownMenu from "./DropdownMenu";
 
 export default function Header() {
   const empresaItems = [
