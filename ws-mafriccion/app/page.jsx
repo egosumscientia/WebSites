@@ -1,7 +1,5 @@
 'use client';
 
-'use client';
-
 import React, { useState, useEffect } from "react";
 import { Button } from "./components/ui/button";
 import { Card, CardContent } from "./components/ui/card";
@@ -33,31 +31,9 @@ export default function MafriccionHome() {
 
   return (
     <div className="bg-gray-50 text-gray-900">
-      {/* Header */}
-      <header className="bg-[#0b2340] text-white shadow-md fixed w-full z-50">
-        <div className="max-w-7xl mx-auto flex justify-between items-center p-4">
-          <h1 className="text-2xl font-bold">
-            <span className="text-blue-400">Ma</span>friccion
-            <span className="text-sm font-normal ml-2">Duración · Confianza</span>
-          </h1>
-          <nav className="hidden md:flex space-x-6 text-sm uppercase font-semibold">
-            <a href="#empresa" className="hover:text-blue-400">Nuestra Empresa</a>
-            <a href="#productos" className="hover:text-blue-400">Productos</a>
-            <a href="#calidad" className="hover:text-blue-400">Calidad y Tecnología</a>
-            <a href="#contacto" className="hover:text-blue-400">Contáctenos</a>
-          </nav>
-
-          /* Menú móvil */
-          <MobileMenuDrawer />
-
-        </div>
-      </header>
-
-      {/* Espaciador para header fijo */}
-      <div className="h-20"></div>
 
       {/* Carrusel con efecto Parallax y fondo aclarado */}
-      <section className="relative w-full h-[70vh] md:h-[90vh] overflow-hidden bg-[#0b2340]">
+      <section className="relative w-full h-[70vh] md:h-[90vh] overflow-hidden bg-[#0b2340] -mt-[1px]">
         <AnimatePresence>
           {images.map((img, index) => (
             index === current && (
